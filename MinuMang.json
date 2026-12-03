@@ -1,7 +1,7 @@
 {
   "firstLayout": "",
   "gdVersion": {
-    "build": 287,
+    "build": 288,
     "major": 5,
     "minor": 6,
     "revision": 0
@@ -924,7 +924,7 @@
       {
         "file": "NewTiledSprite14.png",
         "kind": "image",
-        "metadata": "",
+        "metadata": "{\"localFilePath\":\"NewTiledSprite14.png\",\"extension\":\".png\",\"pskl\":{}}",
         "name": "NewTiledSprite14.png",
         "smoothed": false,
         "userAdded": false
@@ -990,6 +990,38 @@
         "kind": "image",
         "metadata": "{\"localFilePath\":\"Platform_JumpThrough3.png\",\"extension\":\".png\",\"pskl\":{}}",
         "name": "Platform_JumpThrough3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite7.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite7.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite8.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite8.png",
         "smoothed": false,
         "userAdded": false
       }
@@ -3543,7 +3575,8 @@
         "zoomFactor": 0.8962460717599646,
         "windowMask": false,
         "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
       },
       "objectsGroups": [],
       "variables": [
@@ -7672,10 +7705,11 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": true,
-        "zoomFactor": 1.3389693172845674,
+        "zoomFactor": 0.8141881203710097,
         "windowMask": false,
         "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
       },
       "objectsGroups": [],
       "variables": [
@@ -7696,8 +7730,8 @@
           "name": "Goblin",
           "persistentUuid": "7028910c-815f-4d34-8b15-0ae234ec293a",
           "width": 0,
-          "x": 104,
-          "y": 41,
+          "x": 96,
+          "y": 224,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -7723,57 +7757,6 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 624,
-          "keepRatio": true,
-          "layer": "",
-          "name": "red_block3",
-          "persistentUuid": "0e549301-0f3b-4ad6-a344-eef35ae7c4ea",
-          "width": 16,
-          "x": 0,
-          "y": 0,
-          "zOrder": 6,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 16,
-          "keepRatio": true,
-          "layer": "",
-          "name": "red_block1",
-          "persistentUuid": "0a1e4a7b-946b-4908-a0d5-0dcd30531c51",
-          "width": 32,
-          "x": 96,
-          "y": 64,
-          "zOrder": 8,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 16,
-          "keepRatio": true,
-          "layer": "",
-          "name": "red_block1",
-          "persistentUuid": "d71eab11-e524-4df2-a0c7-9c19fb3ceae5",
-          "width": 16,
-          "x": 160,
-          "y": 64,
-          "zOrder": 9,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
           "height": 16,
           "keepRatio": true,
           "layer": "",
@@ -7783,74 +7766,6 @@
           "x": 16,
           "y": 736,
           "zOrder": 10,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 16,
-          "keepRatio": true,
-          "layer": "",
-          "name": "red_block1",
-          "persistentUuid": "4583a962-d568-454c-8265-ed4c1c139773",
-          "width": 32,
-          "x": 192,
-          "y": 80,
-          "zOrder": 11,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 9,
-          "keepRatio": true,
-          "layer": "",
-          "name": "moving",
-          "persistentUuid": "e29b80ba-6e2e-404f-bf05-a54ac69ecea3",
-          "width": 32,
-          "x": 256,
-          "y": 96,
-          "zOrder": 12,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 432,
-          "keepRatio": true,
-          "layer": "",
-          "name": "red_block1",
-          "persistentUuid": "916ef2af-2d42-4f58-b8cc-9c05a4ad09f3",
-          "width": 16,
-          "x": 432,
-          "y": 0,
-          "zOrder": 13,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 16,
-          "keepRatio": true,
-          "layer": "",
-          "name": "red_block3",
-          "persistentUuid": "f2be8cb8-109d-450f-a947-6c41e1f4f2af",
-          "width": 80,
-          "x": 240,
-          "y": 16,
-          "zOrder": 14,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -7884,23 +7799,6 @@
           "x": 400,
           "y": 48,
           "zOrder": 21,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 48,
-          "keepRatio": true,
-          "layer": "",
-          "name": "red_block1",
-          "persistentUuid": "1ba4d6f1-9bbe-4ef8-9231-1586f171d731",
-          "width": 16,
-          "x": 336,
-          "y": 112,
-          "zOrder": 22,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -7996,60 +7894,11 @@
           "keepRatio": true,
           "layer": "",
           "name": "red_block1",
-          "persistentUuid": "1616010d-ca19-488e-8e36-40324400b6e6",
-          "width": 128,
-          "x": 112,
-          "y": 256,
-          "zOrder": 28,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 16,
-          "keepRatio": true,
-          "layer": "",
-          "name": "red_block1",
           "persistentUuid": "b413d2fe-c7a2-491e-9e13-5c3a01977fcb",
           "width": 48,
           "x": 336,
           "y": 368,
           "zOrder": 32,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": false,
-          "height": 0,
-          "keepRatio": true,
-          "layer": "",
-          "name": "EnemyBlock",
-          "persistentUuid": "643edcdb-bcfc-441f-9574-2f0ac3bcd9b3",
-          "width": 0,
-          "x": 240,
-          "y": 240,
-          "zOrder": 34,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": false,
-          "height": 0,
-          "keepRatio": true,
-          "layer": "",
-          "name": "EnemyBlock",
-          "persistentUuid": "65f30742-14a8-4b9e-a7f9-25db7a24064d",
-          "width": 0,
-          "x": 96,
-          "y": 240,
-          "zOrder": 35,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -8084,88 +7933,6 @@
           "x": 272,
           "y": 160,
           "zOrder": 37,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": false,
-          "height": 0,
-          "keepRatio": true,
-          "layer": "",
-          "name": "red_block1",
-          "persistentUuid": "0a5608c7-2cff-4a25-881b-9187fb78f399",
-          "width": 0,
-          "x": 272,
-          "y": 256,
-          "zOrder": 38,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": false,
-          "height": 0,
-          "keepRatio": true,
-          "layer": "",
-          "name": "enemy",
-          "persistentUuid": "ad898907-a8f4-4164-ba82-ee834cc5bef2",
-          "width": 0,
-          "x": 152,
-          "y": 232,
-          "zOrder": 39,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 32,
-          "keepRatio": true,
-          "layer": "",
-          "name": "red_block1",
-          "persistentUuid": "2bfe89a0-d98d-479f-b2a8-6148bafbdce1",
-          "width": 32,
-          "x": 272,
-          "y": 224,
-          "zOrder": 41,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": false,
-          "height": 0,
-          "keepRatio": true,
-          "layer": "",
-          "name": "red_block1",
-          "persistentUuid": "b93d72e8-0450-4501-98c0-c32263bdb880",
-          "width": 0,
-          "x": 288,
-          "y": 256,
-          "zOrder": 42,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 16,
-          "keepRatio": true,
-          "layer": "",
-          "name": "red_block1",
-          "persistentUuid": "9e8a0d66-1928-4e96-a1b1-53d490c393e1",
-          "width": 32,
-          "x": 272,
-          "y": 144,
-          "zOrder": 44,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -8233,40 +8000,6 @@
           "x": 352,
           "y": 336,
           "zOrder": 49,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 9,
-          "keepRatio": true,
-          "layer": "",
-          "name": "moving",
-          "persistentUuid": "62a3c326-0fff-4328-8a57-8d45d543b368",
-          "width": 48,
-          "x": 192,
-          "y": 343,
-          "zOrder": 50,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 16,
-          "keepRatio": true,
-          "layer": "",
-          "name": "red_block1",
-          "persistentUuid": "fdf77c47-3ca4-4020-8e74-772348ea1ef4",
-          "width": 96,
-          "x": 208,
-          "y": 288,
-          "zOrder": 51,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -8539,73 +8272,6 @@
         },
         {
           "angle": 0,
-          "customSize": false,
-          "height": 0,
-          "keepRatio": true,
-          "layer": "",
-          "name": "enemy",
-          "persistentUuid": "76f3ea20-626b-46ab-9144-77512b2d2714",
-          "width": 0,
-          "x": 80,
-          "y": 336,
-          "zOrder": 72,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 16,
-          "keepRatio": true,
-          "layer": "",
-          "name": "red_block1",
-          "persistentUuid": "416457c3-8fe3-434b-bff4-3f1dd7164b12",
-          "width": 16,
-          "x": 80,
-          "y": 368,
-          "zOrder": 73,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 16,
-          "keepRatio": true,
-          "layer": "",
-          "name": "red_block1",
-          "persistentUuid": "dcee252b-9381-47c3-9050-b621e803451f",
-          "width": 16,
-          "x": 144,
-          "y": 368,
-          "zOrder": 74,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 16,
-          "keepRatio": true,
-          "layer": "",
-          "name": "bridge",
-          "persistentUuid": "0ae8f4a7-37e8-43a7-9f39-163a620787ce",
-          "width": 48,
-          "x": 96,
-          "y": 368,
-          "zOrder": 75,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
           "customSize": true,
           "depth": 1,
           "height": 8,
@@ -8617,40 +8283,6 @@
           "x": 208,
           "y": 280,
           "zOrder": 76,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 16,
-          "keepRatio": true,
-          "layer": "",
-          "name": "red_block1",
-          "persistentUuid": "aefa60b8-4853-417b-8946-f7e495f30b40",
-          "width": 32,
-          "x": 208,
-          "y": 144,
-          "zOrder": 77,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 16,
-          "keepRatio": true,
-          "layer": "",
-          "name": "red_block1",
-          "persistentUuid": "2d0c96ca-144c-4aac-ac0f-fbe800afe7bb",
-          "width": 32,
-          "x": 128,
-          "y": 144,
-          "zOrder": 80,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -8732,23 +8364,6 @@
           "x": 176,
           "y": 208,
           "zOrder": 84,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 16,
-          "keepRatio": true,
-          "layer": "",
-          "name": "red_block1",
-          "persistentUuid": "a3ebf8df-c406-4651-8022-6c3e7ca03691",
-          "width": 32,
-          "x": 80,
-          "y": 144,
-          "zOrder": 85,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -8850,23 +8465,6 @@
           "x": 1008,
           "y": 80,
           "zOrder": 93,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 432,
-          "keepRatio": true,
-          "layer": "",
-          "name": "dark_red_block1",
-          "persistentUuid": "34fb3ad2-bd6a-42be-9292-0bc161a3c7a3",
-          "width": 16,
-          "x": 432,
-          "y": 0,
-          "zOrder": 94,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -9283,22 +8881,6 @@
           "x": 592,
           "y": 368,
           "zOrder": 135,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": false,
-          "height": 0,
-          "keepRatio": true,
-          "layer": "",
-          "name": "enemy2",
-          "persistentUuid": "7f19a4f9-48e0-438d-89a8-80b382460098",
-          "width": 0,
-          "x": 496,
-          "y": 344,
-          "zOrder": 137,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -9840,23 +9422,6 @@
           "height": 16,
           "keepRatio": true,
           "layer": "",
-          "name": "red_block1",
-          "persistentUuid": "3cd4df72-ad85-4dd7-ab5a-f601092e001d",
-          "width": 32,
-          "x": 368,
-          "y": 128,
-          "zOrder": 170,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 16,
-          "keepRatio": true,
-          "layer": "",
           "name": "bridge",
           "persistentUuid": "c6028034-5574-4d96-bbc9-675b692aa7be",
           "width": 144,
@@ -9912,6 +9477,421 @@
           "x": 64,
           "y": 352,
           "zOrder": 174,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "EnemyW",
+          "persistentUuid": "af276b1b-4bc0-4e89-a14b-b7e0c44097e3",
+          "width": 0,
+          "x": 512,
+          "y": 352,
+          "zOrder": 175,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "EnemyW",
+          "persistentUuid": "a026e530-b8fd-4e29-8b35-4ca18eacf7eb",
+          "width": 0,
+          "x": 128,
+          "y": 240,
+          "zOrder": 176,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "EnemyW",
+          "persistentUuid": "304d3efa-9f04-4a94-ac04-5b333947efaf",
+          "width": 0,
+          "x": 112,
+          "y": 352,
+          "zOrder": 177,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "HoneyEB",
+          "persistentUuid": "e057e4b5-ed64-4dfa-86bd-4de1bcc35e75",
+          "width": 0,
+          "x": 240,
+          "y": 240,
+          "zOrder": 178,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "HoneyEB",
+          "persistentUuid": "0355c9ee-2093-4e64-ad71-93b00d6dfdfc",
+          "width": 0,
+          "x": 96,
+          "y": 240,
+          "zOrder": 179,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 16,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Mesi1",
+          "persistentUuid": "bb5bf093-1df3-4b8f-baa4-054b67d2bd09",
+          "width": 128,
+          "x": 112,
+          "y": 256,
+          "zOrder": 180,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 48,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Mesi2",
+          "persistentUuid": "e6002416-b2c4-415e-b8e8-10098c584c30",
+          "width": 32,
+          "x": 272,
+          "y": 224,
+          "zOrder": 181,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 16,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Mesi2",
+          "persistentUuid": "0edf27fc-5a6e-4b55-a120-9d2de85485b0",
+          "width": 96,
+          "x": 208,
+          "y": 288,
+          "zOrder": 182,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 48,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Mesi2",
+          "persistentUuid": "9131c2b5-1f53-44c0-b7e6-35535cff0ada",
+          "width": 16,
+          "x": 336,
+          "y": 112,
+          "zOrder": 183,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 16,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Mesi1",
+          "persistentUuid": "b793a872-ab33-4f45-9265-c52088a62ced",
+          "width": 32,
+          "x": 368,
+          "y": 128,
+          "zOrder": 184,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "HoneyMP",
+          "persistentUuid": "196e3b55-7caf-4627-b958-01768001126a",
+          "width": 0,
+          "x": 256,
+          "y": 96,
+          "zOrder": 185,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 16,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Mesi1",
+          "persistentUuid": "72251ee5-7427-4e3a-a5d3-86a4e2b77852",
+          "width": 32,
+          "x": 208,
+          "y": 144,
+          "zOrder": 186,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 16,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Mesi1",
+          "persistentUuid": "14b2c6b0-ecc5-4639-ba1e-ce05937fb97d",
+          "width": 32,
+          "x": 272,
+          "y": 144,
+          "zOrder": 187,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 16,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Mesi1",
+          "persistentUuid": "48eb4f7f-325b-4e74-a69d-fda820694e71",
+          "width": 32,
+          "x": 192,
+          "y": 80,
+          "zOrder": 188,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 16,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Mesi2",
+          "persistentUuid": "2e1dc84d-1ca6-43e9-9e66-02449a17d2bf",
+          "width": 80,
+          "x": 240,
+          "y": 16,
+          "zOrder": 189,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Mesi1",
+          "persistentUuid": "f8673cb5-7702-4a49-a0ae-25061474e8fa",
+          "width": 0,
+          "x": 160,
+          "y": 64,
+          "zOrder": 190,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 16,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Mesi1",
+          "persistentUuid": "dd3d972b-4f67-4c90-9061-89a68fc5699f",
+          "width": 32,
+          "x": 96,
+          "y": 64,
+          "zOrder": 191,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 16,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Mesi1",
+          "persistentUuid": "706f540c-5c44-488f-b1e6-0cc9a3abbc89",
+          "width": 32,
+          "x": 128,
+          "y": 144,
+          "zOrder": 192,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 16,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Mesi1",
+          "persistentUuid": "186efb68-3a5c-4a23-8bb2-2ca5902ab852",
+          "width": 32,
+          "x": 80,
+          "y": 144,
+          "zOrder": 193,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 8,
+          "keepRatio": true,
+          "layer": "",
+          "name": "HoneyBridge",
+          "persistentUuid": "9943bb34-7b14-48c9-9532-d149b76319d0",
+          "width": 48,
+          "x": 96,
+          "y": 368,
+          "zOrder": 194,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Mesi2",
+          "persistentUuid": "d7970ebe-02a7-4960-912d-a124ccd233a1",
+          "width": 0,
+          "x": 144,
+          "y": 368,
+          "zOrder": 196,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Mesi2",
+          "persistentUuid": "1f216a61-a3d5-4330-ac6a-2d9cfec7a8c7",
+          "width": 0,
+          "x": 80,
+          "y": 368,
+          "zOrder": 197,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "HoneyMP",
+          "persistentUuid": "00f14f8c-a1c2-4ab5-a30e-6ce875555ee8",
+          "width": 0,
+          "x": 192,
+          "y": 352,
+          "zOrder": 198,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 432,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Mesi3",
+          "persistentUuid": "eac820a2-a8e4-459c-aa48-0a29d20be82b",
+          "width": 16,
+          "x": 432,
+          "y": 0,
+          "zOrder": 199,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 624,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Mesi3",
+          "persistentUuid": "2dd744ed-0f27-4c5e-aff0-d5104d68cd98",
+          "width": 16,
+          "x": 0,
+          "y": 0,
+          "zOrder": 200,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -10125,7 +10105,15 @@
           "width": 16,
           "variables": [],
           "effects": [],
-          "behaviors": []
+          "behaviors": [
+            {
+              "canBeGrabbed": true,
+              "name": "Platform",
+              "platformType": "NormalPlatform",
+              "type": "PlatformBehavior::PlatformBehavior",
+              "yGrabOffset": 0
+            }
+          ]
         },
         {
           "assetStoreId": "",
@@ -10137,7 +10125,15 @@
           "width": 16,
           "variables": [],
           "effects": [],
-          "behaviors": []
+          "behaviors": [
+            {
+              "canBeGrabbed": true,
+              "name": "Platform",
+              "platformType": "NormalPlatform",
+              "type": "PlatformBehavior::PlatformBehavior",
+              "yGrabOffset": 0
+            }
+          ]
         },
         {
           "assetStoreId": "",
@@ -10149,7 +10145,15 @@
           "width": 16,
           "variables": [],
           "effects": [],
-          "behaviors": []
+          "behaviors": [
+            {
+              "canBeGrabbed": true,
+              "name": "Platform",
+              "platformType": "NormalPlatform",
+              "type": "PlatformBehavior::PlatformBehavior",
+              "yGrabOffset": 0
+            }
+          ]
         },
         {
           "assetStoreId": "",
@@ -10224,10 +10228,10 @@
           "effects": [],
           "behaviors": [
             {
-              "canBeGrabbed": true,
               "name": "Platform",
-              "platformType": "Jumpthru",
               "type": "PlatformBehavior::PlatformBehavior",
+              "canBeGrabbed": true,
+              "platformType": "Jumpthru",
               "yGrabOffset": 0
             }
           ]
@@ -10242,7 +10246,15 @@
           "width": 16,
           "variables": [],
           "effects": [],
-          "behaviors": []
+          "behaviors": [
+            {
+              "canBeGrabbed": true,
+              "name": "Platform",
+              "platformType": "NormalPlatform",
+              "type": "PlatformBehavior::PlatformBehavior",
+              "yGrabOffset": 0
+            }
+          ]
         },
         {
           "assetStoreId": "",
@@ -10255,6 +10267,222 @@
           "variables": [],
           "effects": [],
           "behaviors": []
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "EnemyW",
+          "persistentUuid": "efcca41e-7968-4393-abf4-53ac6815fc70",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [
+            {
+              "name": "PlatformerObject",
+              "type": "PlatformBehavior::PlatformerObjectBehavior",
+              "acceleration": 900,
+              "canGoDownFromJumpthru": true,
+              "canGrabPlatforms": false,
+              "canGrabWithoutMoving": true,
+              "deceleration": 1500,
+              "gravity": 1000,
+              "ignoreDefaultControls": true,
+              "jumpSpeed": 600,
+              "jumpSustainTime": 0.2,
+              "ladderClimbingSpeed": 150,
+              "maxFallingSpeed": 700,
+              "maxSpeed": 100,
+              "slopeMaxAngle": 60,
+              "useLegacyTrajectory": false,
+              "useRepeatedJump": false,
+              "xGrabTolerance": 10,
+              "yGrabOffset": 0
+            }
+          ],
+          "animations": [
+            {
+              "name": "NewSprite",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "metadata": "{\"pskl\":{}}",
+                  "timeBetweenFrames": 0.18,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "NewSprite.png",
+                      "points": [
+                        {
+                          "name": "WallCheck",
+                          "x": 20,
+                          "y": 21
+                        }
+                      ],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 1
+                          },
+                          {
+                            "x": 13,
+                            "y": 1
+                          },
+                          {
+                            "x": 13,
+                            "y": 15
+                          },
+                          {
+                            "x": 0,
+                            "y": 15
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "NewSprite2.png",
+                      "points": [
+                        {
+                          "name": "WallCheck",
+                          "x": 20,
+                          "y": 21
+                        }
+                      ],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 1
+                          },
+                          {
+                            "x": 13,
+                            "y": 1
+                          },
+                          {
+                            "x": 13,
+                            "y": 15
+                          },
+                          {
+                            "x": 0,
+                            "y": 15
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "NewSprite7.png",
+                      "points": [
+                        {
+                          "name": "WallCheck",
+                          "x": 20,
+                          "y": 21
+                        }
+                      ],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 1
+                          },
+                          {
+                            "x": 13,
+                            "y": 1
+                          },
+                          {
+                            "x": 13,
+                            "y": 15
+                          },
+                          {
+                            "x": 0,
+                            "y": 15
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "NewSprite8.png",
+                      "points": [
+                        {
+                          "name": "WallCheck",
+                          "x": 20,
+                          "y": 21
+                        }
+                      ],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 1
+                          },
+                          {
+                            "x": 13,
+                            "y": 1
+                          },
+                          {
+                            "x": 13,
+                            "y": 15
+                          },
+                          {
+                            "x": 0,
+                            "y": 15
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ],
       "objectsFolderStructure": {
@@ -10295,6 +10523,9 @@
           },
           {
             "objectName": "HoneyMP"
+          },
+          {
+            "objectName": "EnemyW"
           }
         ]
       },
@@ -11561,7 +11792,7 @@
                 "value": "FlippableCapability::FlippableBehavior::FlippedX"
               },
               "parameters": [
-                "enemy",
+                "EnemyW",
                 "Flippable"
               ]
             }
@@ -11572,7 +11803,7 @@
                 "value": "PlatformBehavior::SimulateLeftKey"
               },
               "parameters": [
-                "enemy",
+                "EnemyW",
                 "PlatformerObject"
               ]
             }
@@ -11587,7 +11818,7 @@
                 "value": "FlippableCapability::FlippableBehavior::FlippedX"
               },
               "parameters": [
-                "enemy",
+                "EnemyW",
                 "Flippable"
               ]
             }
@@ -11598,7 +11829,7 @@
                 "value": "PlatformBehavior::SimulateRightKey"
               },
               "parameters": [
-                "enemy",
+                "EnemyW",
                 "PlatformerObject"
               ]
             }
@@ -11613,8 +11844,8 @@
               },
               "parameters": [
                 "HoneyEB",
-                "enemy.PointX(\"Wallcheck\")",
-                "enemy.PointY(\"Wallcheck\")"
+                "EnemyW.PointX(\"WallCheck\")",
+                "EnemyW.PointY(\"WallCheck\")"
               ]
             }
           ],
@@ -11629,7 +11860,7 @@
                     "value": "FlippableCapability::FlippableBehavior::FlippedX"
                   },
                   "parameters": [
-                    "enemy",
+                    "EnemyW",
                     "Flippable"
                   ]
                 }
@@ -11640,7 +11871,7 @@
                     "value": "FlippableCapability::FlippableBehavior::FlipX"
                   },
                   "parameters": [
-                    "enemy",
+                    "EnemyW",
                     "Flippable",
                     "yes"
                   ]
@@ -11655,7 +11886,7 @@
                     "value": "FlippableCapability::FlippableBehavior::FlippedX"
                   },
                   "parameters": [
-                    "enemy",
+                    "EnemyW",
                     "Flippable"
                   ]
                 }
@@ -11666,7 +11897,7 @@
                     "value": "FlippableCapability::FlippableBehavior::FlipX"
                   },
                   "parameters": [
-                    "enemy",
+                    "EnemyW",
                     "Flippable",
                     "no"
                   ]
@@ -11702,7 +11933,7 @@
                   },
                   "parameters": [
                     "Goblin",
-                    "enemy",
+                    "EnemyW",
                     "",
                     "",
                     ""
@@ -11807,79 +12038,6 @@
                 "",
                 "\"Platformer\"",
                 ""
-              ]
-            }
-          ]
-        },
-        {
-          "aiGeneratedEventId": "01M7Z6XPB9BW2R0ZQ8MMSXRFCZ",
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "value": "FlippableCapability::FlippableBehavior::FlippedX"
-              },
-              "parameters": [
-                "enemy",
-                "Flippable"
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "PlatformBehavior::SimulateRightKey"
-              },
-              "parameters": [
-                "enemy2",
-                "PlatformerObject"
-              ]
-            },
-            {
-              "type": {
-                "value": "FlippableCapability::FlippableBehavior::FlipX"
-              },
-              "parameters": [
-                "enemy2",
-                "Flippable",
-                "no"
-              ]
-            }
-          ]
-        },
-        {
-          "aiGeneratedEventId": "01M7Z6XPB9BW2R0ZQ8MMSXRFCZ",
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "inverted": true,
-                "value": "FlippableCapability::FlippableBehavior::FlippedX"
-              },
-              "parameters": [
-                "enemy",
-                "Flippable"
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "PlatformBehavior::SimulateLeftKey"
-              },
-              "parameters": [
-                "enemy2",
-                "PlatformerObject"
-              ]
-            },
-            {
-              "type": {
-                "value": "FlippableCapability::FlippableBehavior::FlipX"
-              },
-              "parameters": [
-                "enemy2",
-                "Flippable",
-                "yes"
               ]
             }
           ]
@@ -24336,7 +24494,8 @@
         "zoomFactor": 0.546875,
         "windowMask": false,
         "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
       }
     }
   ],
