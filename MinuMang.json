@@ -8887,7 +8887,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": true,
-        "zoomFactor": 0.6244537826600157,
+        "zoomFactor": 1.2952916551236255,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
@@ -8912,8 +8912,8 @@
           "name": "Goblin",
           "persistentUuid": "7028910c-815f-4d34-8b15-0ae234ec293a",
           "width": 0,
-          "x": 528,
-          "y": 336,
+          "x": 752,
+          "y": 176,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -12060,7 +12060,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": true,
-        "zoomFactor": 0.9610368693714727,
+        "zoomFactor": 0.8700232859857303,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
@@ -12100,10 +12100,10 @@
           "effects": [],
           "behaviors": [
             {
-              "canBeGrabbed": true,
               "name": "Platform",
-              "platformType": "NormalPlatform",
               "type": "PlatformBehavior::PlatformBehavior",
+              "canBeGrabbed": true,
+              "platformType": "NormalPlatform",
               "yGrabOffset": 0
             }
           ]
@@ -12120,10 +12120,10 @@
           "effects": [],
           "behaviors": [
             {
-              "canBeGrabbed": true,
               "name": "Platform",
-              "platformType": "NormalPlatform",
               "type": "PlatformBehavior::PlatformBehavior",
+              "canBeGrabbed": true,
+              "platformType": "NormalPlatform",
               "yGrabOffset": 0
             }
           ]
@@ -12140,10 +12140,10 @@
           "effects": [],
           "behaviors": [
             {
-              "canBeGrabbed": true,
               "name": "Platform",
-              "platformType": "NormalPlatform",
               "type": "PlatformBehavior::PlatformBehavior",
+              "canBeGrabbed": true,
+              "platformType": "NormalPlatform",
               "yGrabOffset": 0
             }
           ]
@@ -26763,12 +26763,12 @@
           "customSize": false,
           "height": 0,
           "keepRatio": true,
-          "layer": "",
+          "layer": "UI",
           "name": "DaggerUI",
-          "persistentUuid": "b395fd0f-370c-4575-b68d-3013edd9d798",
+          "persistentUuid": "7ed482da-afaa-47a1-a917-96cd9b3d6abc",
           "width": 0,
-          "x": 830,
-          "y": 87,
+          "x": 866,
+          "y": 88,
           "zOrder": 230,
           "numberProperties": [],
           "stringProperties": [],
@@ -26787,7 +26787,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.546875,
+        "zoomFactor": 1.688853694704126,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
