@@ -1,7 +1,7 @@
 {
   "firstLayout": "",
   "gdVersion": {
-    "build": 287,
+    "build": 288,
     "major": 5,
     "minor": 6,
     "revision": 0
@@ -1312,6 +1312,30 @@
         "kind": "image",
         "metadata": "",
         "name": "Neon Crystal Dungeon Corridor.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Platform_Bridge4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Platform_Bridge4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Platform_JumpThrough4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Platform_JumpThrough4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "NewTiledSprite24.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "NewTiledSprite24.png",
         "smoothed": false,
         "userAdded": false
       }
@@ -4250,7 +4274,8 @@
         "zoomFactor": 0.7345289539498889,
         "windowMask": false,
         "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
       },
       "objectsGroups": [],
       "variables": [
@@ -8971,7 +8996,8 @@
         "zoomFactor": 1.3841198046307304,
         "windowMask": false,
         "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
       },
       "objectsGroups": [],
       "variables": [
@@ -12539,7 +12565,8 @@
         "zoomFactor": 1.0973679695629575,
         "windowMask": false,
         "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
       },
       "objectsGroups": [],
       "variables": [],
@@ -13071,6 +13098,66 @@
           "effects": [],
           "behaviors": [],
           "animations": []
+        },
+        {
+          "assetStoreId": "",
+          "height": 8,
+          "name": "BridgePink",
+          "persistentUuid": "060ec2fc-96ec-40b3-a907-4c19c7b7515c",
+          "texture": "Platform_Bridge4.png",
+          "type": "TiledSpriteObject::TiledSprite",
+          "width": 16,
+          "variables": [],
+          "effects": [],
+          "behaviors": []
+        },
+        {
+          "assetStoreId": "",
+          "height": 8,
+          "name": "MovingPlatformP",
+          "persistentUuid": "9ebd3c4f-1f43-47a1-aedc-39900443db99",
+          "texture": "Platform_JumpThrough4.png",
+          "type": "TiledSpriteObject::TiledSprite",
+          "width": 16,
+          "variables": [],
+          "effects": [],
+          "behaviors": []
+        },
+        {
+          "assetStoreId": "",
+          "height": 16,
+          "name": "EnemyPB",
+          "persistentUuid": "f2b987b1-be4b-4fd3-b798-62acf3043db8",
+          "texture": "NewTiledSprite24.png",
+          "type": "TiledSpriteObject::TiledSprite",
+          "width": 16,
+          "variables": [],
+          "effects": [],
+          "behaviors": []
+        },
+        {
+          "assetStoreId": "",
+          "height": 16,
+          "name": "PortalPink",
+          "persistentUuid": "dfa3f4f4-75cc-4485-b3b2-75fdc24c89b3",
+          "texture": "",
+          "type": "TiledSpriteObject::TiledSprite",
+          "width": 16,
+          "variables": [],
+          "effects": [],
+          "behaviors": []
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "NewSprite3",
+          "persistentUuid": "279f0421-ffab-4ded-bc92-41df3b223317",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": []
         }
       ],
       "objectsFolderStructure": {
@@ -13102,6 +13189,21 @@
           },
           {
             "objectName": "NewSprite2"
+          },
+          {
+            "objectName": "BridgePink"
+          },
+          {
+            "objectName": "MovingPlatformP"
+          },
+          {
+            "objectName": "EnemyPB"
+          },
+          {
+            "objectName": "PortalPink"
+          },
+          {
+            "objectName": "NewSprite3"
           }
         ]
       },
@@ -26846,7 +26948,8 @@
         "zoomFactor": 0.6455105703311479,
         "windowMask": false,
         "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
       }
     }
   ],
