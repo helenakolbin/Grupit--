@@ -1,7 +1,7 @@
 {
   "firstLayout": "",
   "gdVersion": {
-    "build": 288,
+    "build": 289,
     "major": 5,
     "minor": 6,
     "revision": 0
@@ -8993,7 +8993,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": true,
-        "zoomFactor": 1.3841198046307304,
+        "zoomFactor": 3.7433928833072985,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
@@ -9018,8 +9018,8 @@
           "name": "Goblin",
           "persistentUuid": "7028910c-815f-4d34-8b15-0ae234ec293a",
           "width": 0,
-          "x": 464,
-          "y": 413,
+          "x": 496,
+          "y": 352,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -9613,38 +9613,6 @@
           "height": 0,
           "keepRatio": true,
           "layer": "",
-          "name": "EnemyBlock",
-          "persistentUuid": "4b5abb45-635a-467d-8055-c4cf7b05b89a",
-          "width": 0,
-          "x": 528,
-          "y": 352,
-          "zOrder": 138,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": false,
-          "height": 0,
-          "keepRatio": true,
-          "layer": "",
-          "name": "EnemyBlock",
-          "persistentUuid": "a2acfd25-448d-4778-a91a-4adb5a8889ac",
-          "width": 0,
-          "x": 480,
-          "y": 352,
-          "zOrder": 139,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": false,
-          "height": 0,
-          "keepRatio": true,
-          "layer": "",
           "name": "coin",
           "persistentUuid": "36d3cc16-6135-41bb-b83c-ec1df21ce094",
           "width": 0,
@@ -9800,22 +9768,6 @@
           "x": 496,
           "y": 128,
           "zOrder": 163,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": false,
-          "height": 0,
-          "keepRatio": true,
-          "layer": "",
-          "name": "bridge",
-          "persistentUuid": "34ae7b5c-7899-4df1-9249-daed4e9a20ba",
-          "width": 0,
-          "x": 480,
-          "y": 144,
-          "zOrder": 164,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -10792,7 +10744,7 @@
           "persistentUuid": "a5ba86d3-aa84-437e-858a-eeb2407d224e",
           "width": 0,
           "x": 496,
-          "y": 320,
+          "y": 304,
           "zOrder": 235,
           "numberProperties": [],
           "stringProperties": [],
@@ -11093,6 +11045,38 @@
           "x": 864,
           "y": 608,
           "zOrder": 253,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "HoneyBridge",
+          "persistentUuid": "c8f642f2-d052-4a59-a7ee-20af5e656543",
+          "width": 0,
+          "x": 496,
+          "y": 336,
+          "zOrder": 254,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "HoneyBridge",
+          "persistentUuid": "1a20f336-4ec5-4d7d-9d4e-f3289ccb560b",
+          "width": 0,
+          "x": 480,
+          "y": 144,
+          "zOrder": 255,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -13479,19 +13463,10 @@
           ]
         },
         {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "value": "CollisionPoint"
-              },
-              "parameters": [
-                "EnemyBlock",
-                "enemy.PointX(\"WL\")",
-                "enemy.PointY(\"WL\")"
-              ]
-            }
-          ],
+          "aiGeneratedEventId": "01M9BH3MZA82ZR6HEEWXAMW7BB",
+          "type": "BuiltinCommonInstructions::ForEach",
+          "object": "enemy",
+          "conditions": [],
           "actions": [],
           "events": [
             {
@@ -13499,125 +13474,88 @@
               "conditions": [
                 {
                   "type": {
-                    "inverted": true,
-                    "value": "FlippableCapability::FlippableBehavior::FlippedX"
+                    "value": "BuiltinCommonInstructions::Or"
                   },
-                  "parameters": [
-                    "enemy",
-                    "Flippable"
+                  "parameters": [],
+                  "subInstructions": [
+                    {
+                      "type": {
+                        "value": "CollisionPoint"
+                      },
+                      "parameters": [
+                        "EnemyBlock",
+                        "enemy.PointX(\"WL\")",
+                        "enemy.PointY(\"WL\")"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "CollisionPoint"
+                      },
+                      "parameters": [
+                        "EnemyPB",
+                        "enemy.PointX(\"WL\")",
+                        "enemy.PointY(\"WL\")"
+                      ]
+                    }
                   ]
                 }
               ],
-              "actions": [
+              "actions": [],
+              "events": [
                 {
-                  "type": {
-                    "value": "FlippableCapability::FlippableBehavior::FlipX"
-                  },
-                  "parameters": [
-                    "enemy",
-                    "Flippable",
-                    "yes"
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "inverted": true,
+                        "value": "FlippableCapability::FlippableBehavior::FlippedX"
+                      },
+                      "parameters": [
+                        "enemy",
+                        "Flippable"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "FlippableCapability::FlippableBehavior::FlipX"
+                      },
+                      "parameters": [
+                        "enemy",
+                        "Flippable",
+                        "yes"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Else",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "FlippableCapability::FlippableBehavior::FlippedX"
+                      },
+                      "parameters": [
+                        "enemy",
+                        "Flippable"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "FlippableCapability::FlippableBehavior::FlipX"
+                      },
+                      "parameters": [
+                        "enemy",
+                        "Flippable",
+                        "no"
+                      ]
+                    }
                   ]
                 }
-              ]
-            },
-            {
-              "type": "BuiltinCommonInstructions::Else",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "FlippableCapability::FlippableBehavior::FlippedX"
-                  },
-                  "parameters": [
-                    "enemy",
-                    "Flippable"
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "FlippableCapability::FlippableBehavior::FlipX"
-                  },
-                  "parameters": [
-                    "enemy",
-                    "Flippable",
-                    "no"
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "aiGeneratedEventId": "01M7Z6WP1K2W4NZ42WH951BFP6",
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "value": "FlippableCapability::FlippableBehavior::FlippedX"
-              },
-              "parameters": [
-                "enemy",
-                "Flippable"
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "PlatformBehavior::SimulateRightKey"
-              },
-              "parameters": [
-                "enemy2",
-                "PlatformerObject"
-              ]
-            },
-            {
-              "type": {
-                "value": "FlippableCapability::FlippableBehavior::FlipX"
-              },
-              "parameters": [
-                "enemy2",
-                "Flippable",
-                "no"
-              ]
-            }
-          ]
-        },
-        {
-          "aiGeneratedEventId": "01M7Z6X0V3WQ4VB5Q4PCKNRP9N",
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "inverted": true,
-                "value": "FlippableCapability::FlippableBehavior::FlippedX"
-              },
-              "parameters": [
-                "enemy",
-                "Flippable"
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "PlatformBehavior::SimulateLeftKey"
-              },
-              "parameters": [
-                "enemy2",
-                "PlatformerObject"
-              ]
-            },
-            {
-              "type": {
-                "value": "FlippableCapability::FlippableBehavior::FlipX"
-              },
-              "parameters": [
-                "enemy2",
-                "Flippable",
-                "yes"
               ]
             }
           ]
@@ -13664,19 +13602,19 @@
                     ">",
                     "Killzone.Y()"
                   ]
+                },
+                {
+                  "type": {
+                    "value": "CollisionNP"
+                  },
+                  "parameters": [
+                    "Goblin",
+                    "Ketas",
+                    "",
+                    "",
+                    ""
+                  ]
                 }
-              ]
-            },
-            {
-              "type": {
-                "value": "CollisionNP"
-              },
-              "parameters": [
-                "Goblin",
-                "Ketas",
-                "",
-                "",
-                ""
               ]
             }
           ],
@@ -13774,59 +13712,6 @@
                 "Killzone.Y()",
                 "",
                 "0"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "inverted": true,
-                "value": "FlippableCapability::FlippableBehavior::FlippedX"
-              },
-              "parameters": [
-                "enemy",
-                "Flippable"
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "FlippableCapability::FlippableBehavior::FlipX"
-              },
-              "parameters": [
-                "enemy",
-                "Flippable",
-                ""
-              ]
-            }
-          ]
-        },
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "value": "FlippableCapability::FlippableBehavior::FlippedX"
-              },
-              "parameters": [
-                "enemy",
-                "Flippable"
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "FlippableCapability::FlippableBehavior::FlipX"
-              },
-              "parameters": [
-                "enemy",
-                "Flippable",
-                "yes"
               ]
             }
           ]
@@ -13944,11 +13829,6 @@
               ]
             }
           ]
-        },
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [],
-          "actions": []
         }
       ],
       "layers": [
@@ -14332,7 +14212,7 @@
                 "value": "CollisionPoint"
               },
               "parameters": [
-                "EnemyBlock",
+                "ene",
                 "enemy.PointX(\"Wallcheck\")",
                 "enemy.PointY(\"Wallcheck\")"
               ]
@@ -26894,6 +26774,37 @@
       "eventsBasedObjects": []
     }
   ],
+  "eventsFunctionsExtensionsFolderStructure": {
+    "folderName": "__ROOT",
+    "children": [
+      {
+        "folderName": "Custom"
+      },
+      {
+        "folderName": "GDevelop Store",
+        "children": [
+          {
+            "itemName": "SmoothCamera"
+          },
+          {
+            "itemName": "RectangleMovement"
+          },
+          {
+            "itemName": "Parallax"
+          },
+          {
+            "itemName": "PlatformerCharacterAnimator"
+          },
+          {
+            "itemName": "LinearMovement"
+          },
+          {
+            "itemName": "Checkpoints"
+          }
+        ]
+      }
+    ]
+  },
   "externalLayouts": [
     {
       "associatedLayout": "Platformer",
