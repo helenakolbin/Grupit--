@@ -1648,6 +1648,38 @@
         "name": "NewTiledSprite29.png",
         "smoothed": false,
         "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite24.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite24.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Pixel-Art Dungeon Victory Screen.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Pixel-Art Dungeon Victory Screen.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Pixel-Art Dungeon Victory Screen2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Pixel-Art Dungeon Victory Screen2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Golden Temple Game Complete.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Golden Temple Game Complete.png",
+        "smoothed": false,
+        "userAdded": false
       }
     ]
   },
@@ -4567,7 +4599,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": true,
-        "zoomFactor": 1.6830048182275643,
+        "zoomFactor": 0.9264677851328371,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
@@ -6516,7 +6548,7 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 176,
+          "height": 128,
           "keepRatio": true,
           "layer": "",
           "name": "red_block3",
@@ -6533,31 +6565,14 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 48,
-          "keepRatio": true,
-          "layer": "",
-          "name": "red_block3",
-          "persistentUuid": "965852fc-91e0-459b-9af3-58dba07b9a1d",
-          "width": 304,
-          "x": 832,
-          "y": 448,
-          "zOrder": 305,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 32,
+          "height": 16,
           "keepRatio": true,
           "layer": "",
           "name": "red_block3",
           "persistentUuid": "95ea5cae-d39f-47cf-8c89-b3935bd10bab",
-          "width": 160,
+          "width": 80,
           "x": 672,
-          "y": 448,
+          "y": 464,
           "zOrder": 306,
           "numberProperties": [],
           "stringProperties": [],
@@ -6639,8 +6654,8 @@
           "layer": "",
           "name": "red_block3",
           "persistentUuid": "2d3712de-9eb8-44bd-9dce-6fd811a8a3c0",
-          "width": 144,
-          "x": 720,
+          "width": 160,
+          "x": 704,
           "y": 256,
           "zOrder": 311,
           "numberProperties": [],
@@ -6651,14 +6666,14 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 32,
+          "height": 16,
           "keepRatio": true,
           "layer": "",
           "name": "red_block3",
           "persistentUuid": "c499ed1d-f724-450f-a8d2-209b69ba649a",
-          "width": 192,
-          "x": 528,
-          "y": 256,
+          "width": 208,
+          "x": 512,
+          "y": 272,
           "zOrder": 312,
           "numberProperties": [],
           "stringProperties": [],
@@ -6668,14 +6683,14 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 48,
+          "height": 16,
           "keepRatio": true,
           "layer": "",
           "name": "red_block3",
           "persistentUuid": "8ee1a5a5-66d0-412e-892b-d5ff7a0023d3",
-          "width": 160,
-          "x": 368,
-          "y": 256,
+          "width": 176,
+          "x": 352,
+          "y": 288,
           "zOrder": 313,
           "numberProperties": [],
           "stringProperties": [],
@@ -6685,14 +6700,14 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 64,
+          "height": 16,
           "keepRatio": true,
           "layer": "",
           "name": "red_block3",
           "persistentUuid": "95101159-0ff3-43a1-829c-dd16ea35f001",
-          "width": 368,
-          "x": 0,
-          "y": 256,
+          "width": 112,
+          "x": 256,
+          "y": 304,
           "zOrder": 314,
           "numberProperties": [],
           "stringProperties": [],
@@ -6707,8 +6722,8 @@
           "layer": "",
           "name": "red_block3",
           "persistentUuid": "d2401ef6-8616-4e48-ae3a-64796fbd985e",
-          "width": 272,
-          "x": 0,
+          "width": 64,
+          "x": 208,
           "y": 320,
           "zOrder": 315,
           "numberProperties": [],
@@ -6861,7 +6876,7 @@
           "width": 80,
           "x": -608,
           "y": 160,
-          "zOrder": 329,
+          "zOrder": 1,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -7435,23 +7450,6 @@
         },
         {
           "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 80,
-          "keepRatio": true,
-          "layer": "BG",
-          "name": "Lock",
-          "persistentUuid": "cee7aaaa-660d-458c-acf9-52cdbe7b8898",
-          "width": 16,
-          "x": -1120,
-          "y": 240,
-          "zOrder": 371,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
           "customSize": false,
           "height": 0,
           "keepRatio": true,
@@ -7555,7 +7553,7 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 240,
+          "height": 320,
           "keepRatio": true,
           "layer": "",
           "name": "red_block3",
@@ -7596,6 +7594,327 @@
           "x": 1120,
           "y": 416,
           "zOrder": 380,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "red_block3",
+          "persistentUuid": "52194586-c116-4ca9-a3cc-5eb0ccb4470d",
+          "width": 0,
+          "x": 1216,
+          "y": 576,
+          "zOrder": 381,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "red_block3",
+          "persistentUuid": "e12f4a51-4840-4fa0-aa26-b1c57e255951",
+          "width": 0,
+          "x": 1200,
+          "y": 560,
+          "zOrder": 382,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 16,
+          "keepRatio": true,
+          "layer": "",
+          "name": "red_block3",
+          "persistentUuid": "6b1e18d0-6c9d-49f4-bc8f-be621aac4722",
+          "width": 48,
+          "x": 1088,
+          "y": 560,
+          "zOrder": 383,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 16,
+          "keepRatio": true,
+          "layer": "",
+          "name": "red_block3",
+          "persistentUuid": "df4664eb-5d20-424b-83d5-bba1eaa1cfe3",
+          "width": 32,
+          "x": 1136,
+          "y": 544,
+          "zOrder": 384,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 16,
+          "keepRatio": true,
+          "layer": "",
+          "name": "red_block3",
+          "persistentUuid": "4c82527b-ae24-4728-8609-adbcfbcbda6c",
+          "width": 96,
+          "x": 992,
+          "y": 544,
+          "zOrder": 385,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 16,
+          "keepRatio": true,
+          "layer": "",
+          "name": "red_block3",
+          "persistentUuid": "7a84a9e5-b8bf-4530-a496-28015827541d",
+          "width": 96,
+          "x": 912,
+          "y": 528,
+          "zOrder": 386,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 16,
+          "keepRatio": true,
+          "layer": "",
+          "name": "red_block3",
+          "persistentUuid": "0342a746-9cf4-4da2-9b36-7f1a968f5421",
+          "width": 64,
+          "x": 864,
+          "y": 512,
+          "zOrder": 387,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 16,
+          "keepRatio": true,
+          "layer": "",
+          "name": "red_block3",
+          "persistentUuid": "f341b6fa-8292-41ea-a817-b6b3e0b87016",
+          "width": 64,
+          "x": 816,
+          "y": 496,
+          "zOrder": 388,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 16,
+          "keepRatio": true,
+          "layer": "",
+          "name": "red_block3",
+          "persistentUuid": "f2333e69-1454-4eca-ab14-6a605a2c0e3c",
+          "width": 96,
+          "x": 736,
+          "y": 480,
+          "zOrder": 389,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 48,
+          "keepRatio": true,
+          "layer": "",
+          "name": "dark_red_block1",
+          "persistentUuid": "63ef2cc3-1589-42da-bff4-b1fa136b3979",
+          "width": 304,
+          "x": 832,
+          "y": 448,
+          "zOrder": 390,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 32,
+          "keepRatio": true,
+          "layer": "",
+          "name": "dark_red_block1",
+          "persistentUuid": "21d5a158-fd41-452d-84e2-4cf039365de3",
+          "width": 80,
+          "x": 752,
+          "y": 448,
+          "zOrder": 391,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 16,
+          "keepRatio": true,
+          "layer": "",
+          "name": "dark_red_block1",
+          "persistentUuid": "0f8c740e-fb61-4d8b-9570-ff2f827be97e",
+          "width": 80,
+          "x": 672,
+          "y": 448,
+          "zOrder": 392,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 96,
+          "keepRatio": true,
+          "layer": "",
+          "name": "red_block3",
+          "persistentUuid": "ec12f329-5101-42b7-9be2-11a680aa3ce4",
+          "width": 16,
+          "x": 1152,
+          "y": 448,
+          "zOrder": 393,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 48,
+          "keepRatio": true,
+          "layer": "",
+          "name": "dark_red_block1",
+          "persistentUuid": "6c64383d-1930-4510-968f-a6cb5e5f1db0",
+          "width": 16,
+          "x": 1136,
+          "y": 448,
+          "zOrder": 394,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 16,
+          "keepRatio": true,
+          "layer": "",
+          "name": "dark_red_block1",
+          "persistentUuid": "77f8069b-22d3-455f-b68b-13854631f813",
+          "width": 352,
+          "x": 352,
+          "y": 256,
+          "zOrder": 395,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 16,
+          "keepRatio": true,
+          "layer": "",
+          "name": "dark_red_block1",
+          "persistentUuid": "79e47875-5fd9-4a24-85cf-93ef39b6c69c",
+          "width": 160,
+          "x": 352,
+          "y": 272,
+          "zOrder": 396,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 48,
+          "keepRatio": true,
+          "layer": "",
+          "name": "dark_red_block1",
+          "persistentUuid": "85768111-efae-4411-9024-521089392678",
+          "width": 96,
+          "x": 256,
+          "y": 256,
+          "zOrder": 397,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 64,
+          "keepRatio": true,
+          "layer": "",
+          "name": "dark_red_block1",
+          "persistentUuid": "0508a030-6222-483b-bc92-2354be5a6c32",
+          "width": 48,
+          "x": 208,
+          "y": 256,
+          "zOrder": 398,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 80,
+          "keepRatio": true,
+          "layer": "",
+          "name": "dark_red_block1",
+          "persistentUuid": "7dfb8fe9-e475-4775-9036-39a7812328f2",
+          "width": 208,
+          "x": 0,
+          "y": 256,
+          "zOrder": 399,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -8374,11 +8693,12 @@
             },
             {
               "type": {
-                "value": "PlayMusic"
+                "value": "PlayMusicOnChannel"
               },
               "parameters": [
                 "",
                 "Neon Underworld_MASTER_FINAL6.wav",
+                "1",
                 "yes",
                 "20",
                 "1"
@@ -9035,7 +9355,7 @@
           "cameraType": "",
           "followBaseLayerCamera": false,
           "isLightingLayer": false,
-          "isLocked": false,
+          "isLocked": true,
           "name": "UI",
           "renderingType": "",
           "visibility": true,
@@ -9157,7 +9477,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": true,
-        "zoomFactor": 1.1343715797161384,
+        "zoomFactor": 1.026942587498147,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
@@ -9183,7 +9503,7 @@
           "persistentUuid": "7028910c-815f-4d34-8b15-0ae234ec293a",
           "width": 0,
           "x": 32,
-          "y": 0,
+          "y": -80,
           "zOrder": 257,
           "numberProperties": [],
           "stringProperties": [],
@@ -9331,8 +9651,8 @@
           "layer": "",
           "name": "spike",
           "persistentUuid": "12fd8128-3507-4986-8cb4-b8773cc78f8d",
-          "width": 16,
-          "x": 288,
+          "width": 32,
+          "x": 272,
           "y": 160,
           "zOrder": 37,
           "numberProperties": [],
@@ -9348,9 +9668,9 @@
           "layer": "",
           "name": "spike",
           "persistentUuid": "38d27cf6-bbb4-49cc-822b-0e0628b6c6e4",
-          "width": 608,
-          "x": -284,
-          "y": 300,
+          "width": 768,
+          "x": -364,
+          "y": 220,
           "zOrder": 45,
           "numberProperties": [],
           "stringProperties": [],
@@ -9466,7 +9786,7 @@
           "name": "coin",
           "persistentUuid": "2363875b-deb8-4ff4-80ee-d6fb6d68623f",
           "width": 0,
-          "x": 240,
+          "x": 256,
           "y": 448,
           "zOrder": 65,
           "numberProperties": [],
@@ -9515,8 +9835,8 @@
           "name": "coin",
           "persistentUuid": "39c1020d-9d89-4a04-8b96-cd6709c5a14b",
           "width": 0,
-          "x": 128,
-          "y": 192,
+          "x": 144,
+          "y": 208,
           "zOrder": 84,
           "numberProperties": [],
           "stringProperties": [],
@@ -9599,8 +9919,8 @@
           "name": "coin",
           "persistentUuid": "6b42a33b-16cd-465b-a65a-27b9c684711e",
           "width": 0,
-          "x": 368,
-          "y": 448,
+          "x": 377,
+          "y": 449,
           "zOrder": 111,
           "numberProperties": [],
           "stringProperties": [],
@@ -10114,7 +10434,7 @@
           "name": "HoneyMP",
           "persistentUuid": "196e3b55-7caf-4627-b958-01768001126a",
           "width": 0,
-          "x": 256,
+          "x": 272,
           "y": 96,
           "zOrder": 185,
           "numberProperties": [],
@@ -11853,7 +12173,7 @@
           "persistentUuid": "2cf5397a-f639-4043-aeb7-e87d7c870607",
           "width": 0,
           "x": 32,
-          "y": 224,
+          "y": 240,
           "zOrder": 300,
           "numberProperties": [],
           "stringProperties": [],
@@ -11917,7 +12237,7 @@
           "persistentUuid": "2d609a45-8980-40ef-9729-a0175afadadd",
           "width": 0,
           "x": 544,
-          "y": 256,
+          "y": 272,
           "zOrder": 304,
           "numberProperties": [],
           "stringProperties": [],
@@ -12016,8 +12336,8 @@
           "layer": "",
           "name": "Mesi3",
           "persistentUuid": "071e3f81-a6fb-4513-b636-0b091ad98d4f",
-          "width": 752,
-          "x": 432,
+          "width": 1088,
+          "x": 96,
           "y": -160,
           "zOrder": 310,
           "numberProperties": [],
@@ -12033,8 +12353,8 @@
           "layer": "",
           "name": "Mesi2",
           "persistentUuid": "1a1a5baa-a6b6-4197-a9b6-cfeec0541aa2",
-          "width": 416,
-          "x": 16,
+          "width": 352,
+          "x": 80,
           "y": -16,
           "zOrder": 311,
           "numberProperties": [],
@@ -12084,7 +12404,7 @@
           "layer": "",
           "name": "Mesi3",
           "persistentUuid": "58cf21fd-5087-42c5-b735-172bc3cc6d03",
-          "width": 688,
+          "width": 256,
           "x": -256,
           "y": -160,
           "zOrder": 314,
@@ -12189,6 +12509,56 @@
           "x": 880,
           "y": 80,
           "zOrder": 320,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "coin",
+          "persistentUuid": "715f359f-e3b8-42ad-b5b0-cf3ed0dc30b3",
+          "width": 0,
+          "x": 176,
+          "y": 400,
+          "zOrder": 321,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 144,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Mesi2",
+          "persistentUuid": "0be789ee-975e-4f25-b2b7-1cd542220809",
+          "width": 16,
+          "x": 80,
+          "y": -160,
+          "zOrder": 322,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 144,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Mesi2",
+          "persistentUuid": "6946297b-376e-4560-a436-51e8b09a1aeb",
+          "width": 16,
+          "x": 0,
+          "y": -160,
+          "zOrder": 323,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -12814,22 +13184,15 @@
             },
             {
               "type": {
-                "value": "PlayMusic"
+                "value": "PlayMusicOnChannel"
               },
               "parameters": [
                 "",
-                "Neon Underworld_MASTER_FINAL5.wav",
+                "Neon Underworld_MASTER_FINAL6.wav",
+                "1",
                 "yes",
                 "20",
                 "1"
-              ]
-            },
-            {
-              "type": {
-                "value": "Hide"
-              },
-              "parameters": [
-                "DaggerUI"
               ]
             }
           ]
@@ -13791,7 +14154,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": true,
-        "zoomFactor": 0.8141881203710095,
+        "zoomFactor": 1.3389693172845671,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
@@ -14047,8 +14410,8 @@
           "name": "scoretxt",
           "persistentUuid": "6643e74f-10bd-4f4f-9cec-1db976478e43",
           "width": 0,
-          "x": 944,
-          "y": 48,
+          "x": 896,
+          "y": 64,
           "zOrder": 40,
           "numberProperties": [],
           "stringProperties": [],
@@ -14667,14 +15030,14 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 208,
+          "height": 224,
           "keepRatio": true,
           "layer": "",
           "name": "Pink2",
           "persistentUuid": "affa0810-4c4f-4cb1-99dd-4b1a68b1c73b",
           "width": 16,
           "x": 0,
-          "y": 192,
+          "y": 176,
           "zOrder": 84,
           "numberProperties": [],
           "stringProperties": [],
@@ -14706,8 +15069,8 @@
           "layer": "",
           "name": "Pink2",
           "persistentUuid": "51571490-b96a-4a25-a93a-74b8eb73f749",
-          "width": 1200,
-          "x": 16,
+          "width": 1120,
+          "x": 96,
           "y": 0,
           "zOrder": 86,
           "numberProperties": [],
@@ -14718,14 +15081,14 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 192,
+          "height": 240,
           "keepRatio": true,
           "layer": "",
           "name": "Pink2",
           "persistentUuid": "0feb6c5c-ba04-4d72-a59f-390e1dfb816d",
           "width": 16,
           "x": 0,
-          "y": 0,
+          "y": -80,
           "zOrder": 87,
           "numberProperties": [],
           "stringProperties": [],
@@ -14841,8 +15204,8 @@
           "layer": "",
           "name": "Pink3",
           "persistentUuid": "5e84a9d1-b232-4aee-8283-92c36e7b53b3",
-          "width": 1056,
-          "x": 16,
+          "width": 1072,
+          "x": 0,
           "y": 160,
           "zOrder": 94,
           "numberProperties": [],
@@ -14853,14 +15216,14 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 496,
+          "height": 576,
           "keepRatio": true,
           "layer": "",
           "name": "Pink3WT",
           "persistentUuid": "98991401-8f3b-40b4-b7f3-ce57cfe04667",
           "width": 224,
           "x": -224,
-          "y": 0,
+          "y": -80,
           "zOrder": 95,
           "numberProperties": [],
           "stringProperties": [],
@@ -16599,8 +16962,8 @@
           "name": "coin",
           "persistentUuid": "d2fb15d0-1f7c-4cd4-b055-2998e55f1e18",
           "width": 0,
-          "x": 856,
-          "y": 214,
+          "x": 832,
+          "y": 224,
           "zOrder": 194,
           "numberProperties": [],
           "stringProperties": [],
@@ -16698,6 +17061,40 @@
           "x": 944,
           "y": 432,
           "zOrder": 200,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 80,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Pink2",
+          "persistentUuid": "ed8881dd-95f1-4dd2-ab6f-c4781807de82",
+          "width": 16,
+          "x": 96,
+          "y": -80,
+          "zOrder": 201,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 80,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Pink3",
+          "persistentUuid": "df722f4f-655e-4ab0-9b70-f01448dbee80",
+          "width": 1424,
+          "x": 112,
+          "y": -80,
+          "zOrder": 202,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -17760,11 +18157,12 @@
             },
             {
               "type": {
-                "value": "PlayMusic"
+                "value": "PlayMusicOnChannel"
               },
               "parameters": [
                 "",
-                "Neon Underworld_MASTER_FINAL4.wav",
+                "Neon Underworld_MASTER_FINAL6.wav",
+                "1",
                 "yes",
                 "20",
                 "1"
@@ -18431,7 +18829,7 @@
           "cameraType": "",
           "followBaseLayerCamera": false,
           "isLightingLayer": false,
-          "isLocked": false,
+          "isLocked": true,
           "name": "UI",
           "renderingType": "",
           "visibility": true,
@@ -18556,7 +18954,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": true,
-        "zoomFactor": 0.8141881203709914,
+        "zoomFactor": 0.7876290101673766,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
@@ -18631,7 +19029,7 @@
           "layer": "",
           "name": "Green",
           "persistentUuid": "7a9357cc-8a66-4e86-b171-5158b7d3ec65",
-          "width": 1680,
+          "width": 752,
           "x": -368,
           "y": 592,
           "zOrder": 7,
@@ -18859,86 +19257,6 @@
           "keepRatio": true,
           "layer": "",
           "name": "coin",
-          "persistentUuid": "9a09ee7f-be8b-41c3-bb46-47df7836cc77",
-          "width": 0,
-          "x": -72,
-          "y": -8,
-          "zOrder": 16,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": false,
-          "height": 0,
-          "keepRatio": true,
-          "layer": "",
-          "name": "coin",
-          "persistentUuid": "f8a69bcf-b4dd-4d70-ba81-c71260930f4d",
-          "width": 0,
-          "x": -40,
-          "y": -8,
-          "zOrder": 17,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": false,
-          "height": 0,
-          "keepRatio": true,
-          "layer": "",
-          "name": "coin",
-          "persistentUuid": "66353eed-c03a-4c7f-b604-ac1e21d47fea",
-          "width": 0,
-          "x": -8,
-          "y": -8,
-          "zOrder": 18,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": false,
-          "height": 0,
-          "keepRatio": true,
-          "layer": "",
-          "name": "coin",
-          "persistentUuid": "e8319491-9a02-4eb2-bbc8-2cf920dc750e",
-          "width": 0,
-          "x": 24,
-          "y": -8,
-          "zOrder": 19,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": false,
-          "height": 0,
-          "keepRatio": true,
-          "layer": "",
-          "name": "coin",
-          "persistentUuid": "f2e0b7f2-1b16-4272-aeb4-3db1cc00061b",
-          "width": 0,
-          "x": 56,
-          "y": -8,
-          "zOrder": 20,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": false,
-          "height": 0,
-          "keepRatio": true,
-          "layer": "",
-          "name": "coin",
           "persistentUuid": "4e13427d-60ab-4389-9c30-670cf09213dc",
           "width": 0,
           "x": -48,
@@ -19091,6 +19409,40 @@
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 16,
+          "keepRatio": true,
+          "layer": "",
+          "name": "GreenEnd",
+          "persistentUuid": "9bd6e679-47d9-4601-9d91-a23e7a6f2227",
+          "width": 928,
+          "x": 384,
+          "y": 592,
+          "zOrder": 21,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 720,
+          "keepRatio": true,
+          "layer": "UI",
+          "name": "BlackOverlay",
+          "persistentUuid": "06b94edb-1b99-4487-8066-e20d103c802d",
+          "width": 1280,
+          "x": 0,
+          "y": 0,
+          "zOrder": 22,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
         }
       ],
       "objects": [
@@ -19165,6 +19517,94 @@
             "align": "left",
             "verticalTextAlignment": "top"
           }
+        },
+        {
+          "assetStoreId": "",
+          "height": 16,
+          "name": "GreenEnd",
+          "persistentUuid": "94443f12-1075-4cce-87a7-6ff384fbf2af",
+          "texture": "NewTiledSprite28.png",
+          "type": "TiledSpriteObject::TiledSprite",
+          "width": 16,
+          "variables": [],
+          "effects": [],
+          "behaviors": [
+            {
+              "canBeGrabbed": true,
+              "name": "Platform",
+              "platformType": "NormalPlatform",
+              "type": "PlatformBehavior::PlatformBehavior",
+              "yGrabOffset": 0
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "BlackOverlay",
+          "persistentUuid": "62e8fe05-02dc-46de-ba88-97fcae924ffa",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [
+            {
+              "isFolded": true,
+              "name": "Tween",
+              "type": "Tween::TweenBehavior"
+            }
+          ],
+          "animations": [
+            {
+              "name": "NewSprite",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "metadata": "{\"pskl\":{}}",
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "NewSprite24.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 64,
+                            "y": 0
+                          },
+                          {
+                            "x": 64,
+                            "y": 64
+                          },
+                          {
+                            "x": 0,
+                            "y": 64
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ],
       "objectsFolderStructure": {
@@ -19181,6 +19621,12 @@
           },
           {
             "objectName": "NewBitmapText"
+          },
+          {
+            "objectName": "GreenEnd"
+          },
+          {
+            "objectName": "BlackOverlay"
           }
         ]
       },
@@ -19198,6 +19644,17 @@
             }
           ],
           "actions": [
+            {
+              "type": {
+                "value": "OpacityCapability::OpacityBehavior::SetValue"
+              },
+              "parameters": [
+                "BlackOverlay",
+                "Opacity",
+                "=",
+                "0"
+              ]
+            },
             {
               "type": {
                 "value": "ZoomCamera"
@@ -19223,11 +19680,12 @@
             },
             {
               "type": {
-                "value": "PlayMusic"
+                "value": "PlayMusicOnChannel"
               },
               "parameters": [
                 "",
                 "Neon Underworld_MASTER_FINAL6.wav",
+                "1",
                 "yes",
                 "20",
                 "1"
@@ -19708,8 +20166,81 @@
         },
         {
           "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [],
-          "actions": []
+          "conditions": [
+            {
+              "type": {
+                "value": "CollisionNP"
+              },
+              "parameters": [
+                "Goblin",
+                "GreenEnd",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::Once"
+              },
+              "parameters": []
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Tween::TweenBehavior::AddObjectOpacityTween3"
+              },
+              "parameters": [
+                "BlackOverlay",
+                "Tween",
+                "Opacity",
+                "\"BlackScreen\"",
+                "255",
+                "\"linear\"",
+                "2",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "FadeMusicVolume"
+              },
+              "parameters": [
+                "",
+                "1",
+                "0",
+                "2"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "Tween::HasFinished"
+              },
+              "parameters": [
+                "BlackOverlay",
+                "Tween",
+                "\"BlackScreen\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"EndScene\"",
+                ""
+              ]
+            }
+          ]
         }
       ],
       "layers": [
@@ -19849,11 +20380,262 @@
           "cameraType": "",
           "followBaseLayerCamera": false,
           "isLightingLayer": false,
-          "isLocked": true,
+          "isLocked": false,
           "name": "UI",
           "renderingType": "",
           "visibility": true,
           "cameras": [],
+          "effects": [
+            {
+              "effectType": "Scene3D::HemisphereLight",
+              "name": "3D Ambient Hemisphere Light",
+              "doubleParameters": {
+                "elevation": 40,
+                "intensity": 0.33,
+                "rotation": 300
+              },
+              "stringParameters": {
+                "groundColor": "127;127;127",
+                "skyColor": "255;255;255",
+                "top": "Z+"
+              },
+              "booleanParameters": {}
+            },
+            {
+              "effectType": "Scene3D::DirectionalLight",
+              "name": "3D Sun Light",
+              "doubleParameters": {
+                "distanceFromCamera": 1500,
+                "elevation": 40,
+                "frustumSize": 4000,
+                "intensity": 0.75,
+                "minimumShadowBias": 0,
+                "rotation": 300,
+                "shadowDistance": 2000,
+                "shadowNormalBias": 1
+              },
+              "stringParameters": {
+                "color": "255;255;255",
+                "shadowQuality": "medium",
+                "shadowRenderingMode": "fittedToCameraView",
+                "top": "Z+"
+              },
+              "booleanParameters": {
+                "isCastingShadow": true
+              }
+            }
+          ]
+        }
+      ],
+      "behaviorsSharedData": [
+        {
+          "name": "Animation",
+          "type": "AnimatableCapability::AnimatableBehavior"
+        },
+        {
+          "name": "Effect",
+          "type": "EffectCapability::EffectBehavior"
+        },
+        {
+          "name": "Flippable",
+          "type": "FlippableCapability::FlippableBehavior"
+        },
+        {
+          "name": "Opacity",
+          "type": "OpacityCapability::OpacityBehavior"
+        },
+        {
+          "name": "Platform",
+          "type": "PlatformBehavior::PlatformBehavior"
+        },
+        {
+          "name": "PlatformerCharacterAnimator",
+          "type": "PlatformerCharacterAnimator::PlatformerCharacterAnimator"
+        },
+        {
+          "name": "PlatformerObject",
+          "type": "PlatformBehavior::PlatformerObjectBehavior"
+        },
+        {
+          "name": "RectangleMovement",
+          "type": "RectangleMovement::RectangleMovement"
+        },
+        {
+          "name": "Resizable",
+          "type": "ResizableCapability::ResizableBehavior"
+        },
+        {
+          "name": "Scale",
+          "type": "ScalableCapability::ScalableBehavior"
+        },
+        {
+          "name": "SmoothCamera",
+          "type": "SmoothCamera::SmoothCamera"
+        },
+        {
+          "name": "SmoothPlatformerCamera",
+          "type": "SmoothCamera::SmoothPlatformerCamera"
+        },
+        {
+          "name": "Text",
+          "type": "TextContainerCapability::TextContainerBehavior"
+        },
+        {
+          "name": "Tween",
+          "type": "Tween::TweenBehavior"
+        }
+      ]
+    },
+    {
+      "b": 255,
+      "disableInputWhenNotFocused": true,
+      "mangledName": "EndScene",
+      "name": "EndScene",
+      "r": 247,
+      "renderer3DWorldScale": 100,
+      "standardSortMethod": true,
+      "stopSoundsOnStartup": true,
+      "title": "",
+      "v": 249,
+      "uiSettings": {
+        "grid": true,
+        "gridType": "rectangular",
+        "gridWidth": 32,
+        "gridHeight": 32,
+        "gridDepth": 32,
+        "gridOffsetX": 0,
+        "gridOffsetY": 0,
+        "gridOffsetZ": 0,
+        "gridColor": 10401023,
+        "gridAlpha": 0.8,
+        "snap": true,
+        "zoomFactor": 0.39251611754882243,
+        "windowMask": false,
+        "selectedLayer": "",
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
+      },
+      "objectsGroups": [],
+      "variables": [],
+      "instances": [
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 736,
+          "keepRatio": true,
+          "layer": "",
+          "name": "EndScene",
+          "persistentUuid": "94b89e45-acdf-4857-8f78-4c329628061f",
+          "width": 1152,
+          "x": 0,
+          "y": 0,
+          "zOrder": 1,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        }
+      ],
+      "objects": [
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "EndScene",
+          "persistentUuid": "4d7d8406-e9f8-46c5-8909-458b0adcf138",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Golden Temple Game Complete.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 1774,
+                            "y": 0
+                          },
+                          {
+                            "x": 1774,
+                            "y": 887
+                          },
+                          {
+                            "x": 0,
+                            "y": 887
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "objectsFolderStructure": {
+        "folderName": "__ROOT",
+        "children": [
+          {
+            "objectName": "EndScene"
+          }
+        ]
+      },
+      "events": [],
+      "layers": [
+        {
+          "ambientLightColorB": 200,
+          "ambientLightColorG": 200,
+          "ambientLightColorR": 200,
+          "camera2DPlaneMaxDrawingDistance": 5000,
+          "camera3DFarPlaneDistance": 10000,
+          "camera3DFieldOfView": 45,
+          "camera3DNearPlaneDistance": 3,
+          "cameraType": "",
+          "followBaseLayerCamera": false,
+          "isLightingLayer": false,
+          "isLocked": false,
+          "name": "",
+          "renderingType": "",
+          "visibility": true,
+          "cameras": [
+            {
+              "defaultSize": true,
+              "defaultViewport": true,
+              "height": 0,
+              "viewportBottom": 1,
+              "viewportLeft": 0,
+              "viewportRight": 1,
+              "viewportTop": 0,
+              "width": 0
+            }
+          ],
           "effects": [
             {
               "effectType": "Scene3D::HemisphereLight",
@@ -19969,6 +20751,9 @@
       },
       {
         "itemName": "Lvl4"
+      },
+      {
+        "itemName": "EndScene"
       }
     ]
   },
